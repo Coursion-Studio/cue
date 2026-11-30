@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Release notes — Cue</title>
-  <meta name="description" content="What changed in each version of Cue, the native macOS terminal. Latest: 0.5.0." />
+  <meta name="description" content="What changed in each version of Cue, the native macOS terminal. Latest: 0.5.1." />
   <link rel="canonical" href="https://cue.coursion.studio/releases.html" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -14,7 +14,7 @@
   <meta property="og:site_name" content="Cue" />
   <meta property="og:url" content="https://cue.coursion.studio/releases.html" />
   <meta property="og:title" content="Release notes — Cue" />
-  <meta property="og:description" content="What changed in each version of Cue. Latest: 0.5.0." />
+  <meta property="og:description" content="What changed in each version of Cue. Latest: 0.5.1." />
   <meta property="og:image" content="https://cue.coursion.studio/og.jpg?v=ec727f9900" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0E1224" />
@@ -35,10 +35,51 @@
       <h1>What's new in Cue</h1>
       <p class="lede">Every version, newest first. Cue checks for updates once a day, or choose <b>Check for Updates…</b> in the Cue menu.</p>
 
+      <article class="release" id="v0.5.1" aria-labelledby="v0.5.1-title">
+        <header class="release-head">
+          <h2 id="v0.5.1-title"><a href="#v0.5.1">0.5.1</a></h2>
+          <span class="release-latest">Latest</span><time datetime="2026-11-16">16 November 2026</time>
+          <a class="release-link" href="https://github.com/Coursion-Studio/cue/releases/tag/v0.5.1">GitHub release</a>
+        </header>
+        <p>Cue 0.5.1 gets a floating capsule and calm, transcript-style output, opens folders from anywhere, and lands new tabs on a ready prompt.</p>
+        <h3>The floating capsule</h3>
+        <ul>
+        <li><strong>One row at the bottom of every pane</strong> — The composer is one floating capsule: a mode glyph, your input, and folder and branch on the right (click to switch). Tab on an empty line or ⌘I flips to Ask AI.</li>
+        <li><strong>It changes with what&#x27;s happening</strong> — While a command runs it becomes a slim strip with a timer and ⌃C Stop, and a password prompt becomes a locked field in the capsule. Completions grow upward out of it.</li>
+        <li><strong>Ask with the failure attached</strong> — A failure leaves a chip offering ⌘I explain. Ask AI keeps the failed command as a token, and the answer appears above the capsule: ⌘↩ runs its command, ⌥↩ edits it first.</li>
+        <li><strong>A quieter new tab</strong> — The wordmark, your shell&#x27;s version and how fast it was ready, then two recent folders, history search and Ask about this folder. Pick with the arrows and Return.</li>
+        </ul>
+        <h3>Open folders from anywhere</h3>
+        <ul>
+        <li><strong>Any folder opens in a new tab</strong> — Drop one on the Dock icon, run <code>open -a Cue ~/dir</code> or send it from another app, even before Cue is running. A file opens its folder.</li>
+        <li><strong>Links that open a folder</strong> — <code>cue://open?path=</code> with a percent-encoded absolute path opens that folder in Cue. It opens existing folders and nothing else.</li>
+        </ul>
+        <h3>Keeps up with heavy output</h3>
+        <ul>
+        <li><strong>Large output about five times faster</strong> — Cue no longer restarts its scrollbar fade on every line, so <code>cat</code> of a large file runs close to bare SwiftTerm.</li>
+        <li><strong>Commands read like a transcript</strong> — No more card boxes. Each command starts in bold with its time faint on the right, and a thin line separates one from the next. They redraw only when that line changes.</li>
+        <li><strong>Running, done or failed at a glance</strong> — A spinner and an accent <code>running · 0:42</code> while it runs, a faint ✓ when it&#x27;s done (bright for two seconds) and a red ✕ with <code>exit 1</code> on a failure.</li>
+        <li><strong>Calm hover actions</strong> — Hovering a command shows Copy Output and Re-run, or Explain on a failure, with the rest under More. They replace the time and never cover the command.</li>
+        </ul>
+        <h3>Lighter, with Metal if you want it</h3>
+        <ul>
+        <li><strong>Folded output counts toward Lines kept</strong> — Long sessions no longer grow without bound. The oldest output goes first, and a trimmed fold keeps its first and last lines.</li>
+        <li><strong>GPU rendering (experimental)</strong> — Turn it on in Settings → Terminal → Window to draw with Metal, about twice as fast. It&#x27;s off by default and falls back if Metal can&#x27;t start.</li>
+        <li><strong>New tabs open on a ready prompt</strong> — Cue starts faster and keeps one shell loaded in the background, so ⌘T lands on a prompt even with slow dotfiles. Off in Settings → Input &amp; History.</li>
+        <li><strong>fish works properly</strong> — Card boundaries arrive once, slow <code>fish_prompt</code> hooks no longer stick, and multi-line commands keep their line breaks, over SSH too.</li>
+        </ul>
+        <h3>Find your way around</h3>
+        <ul>
+        <li><strong>A welcome tour for new installs</strong> — Cards, the Quick Terminal key, themes, tabs, a Nerd Font check and AI setup. Skip it any time and reopen it from Help or ⌘K.</li>
+        <li><strong>What&#x27;s New after each update</strong> — This tour, once per version. Reopen it from the Cue menu, the bottom of the Settings sidebar or ⌘K.</li>
+        <li><strong>One command waits for a slow shell</strong> — Return while the shell starts keeps the command in the field, marked &quot;Runs when zsh is ready&quot;. Edit it or press Esc to cancel. Extra Returns don&#x27;t queue more.</li>
+        </ul>
+      </article>
+
       <article class="release" id="v0.5.0" aria-labelledby="v0.5.0-title">
         <header class="release-head">
           <h2 id="v0.5.0-title"><a href="#v0.5.0">0.5.0</a></h2>
-          <span class="release-latest">Latest</span><time datetime="2026-10-18">18 October 2026</time>
+          <time datetime="2026-10-18">18 October 2026</time>
           <a class="release-link" href="https://github.com/Coursion-Studio/cue/releases/tag/v0.5.0">GitHub release</a>
         </header>
         <ul>
