@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Privacy — Cue</title>
-  <meta name="description" content="Cue collects nothing: no analytics, no telemetry, no account. Here is every time it uses the network." />
+  <meta name="description" content="Cue collects nothing on its own: no analytics, no telemetry, no account. Here is every time it uses the network." />
   <link rel="canonical" href="https://cue.coursion.studio/privacy.html" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -29,9 +29,9 @@
 
     <main class="legal">
       <p class="eyebrow">Privacy</p>
-      <h1>Cue collects nothing.</h1>
-      <p class="updated">Last updated 17 October 2026</p>
-      <p class="lede">Cue has no analytics, no telemetry, no crash reporting service and no account. It never builds a profile of you. What you type, what your commands print and what is in your files stay on your Mac. Cue only uses the network in the two cases below.</p>
+      <h1>Cue collects nothing on its own.</h1>
+      <p class="updated">Last updated 30 November 2026</p>
+      <p class="lede">Cue has no analytics, no telemetry, no crash reporting service and no account. It never builds a profile of you. What you type, what your commands print and what is in your files stay on your Mac. Cue only uses the network in the three cases below, and two of them only when you ask it to.</p>
 
       <section>
         <h2>1. Checking for updates</h2>
@@ -47,6 +47,17 @@
           <li><b>With the <code>claude</code> CLI.</b> Cue runs the <code>claude</code> program already installed on your Mac and passes it the same redacted text. That tool then talks to Anthropic under your own sign-in and its own terms.</li>
         </ul>
         <p>Your API key is stored in the macOS Keychain. It is never written to a file, logged or sent anywhere but Anthropic. If you never set up a key or the CLI, nothing is sent. You can also switch AI off in Settings.</p>
+      </section>
+
+      <section>
+        <h2>3. Feedback you send</h2>
+        <p>Help &rarr; <b>Report a Problem…</b> and <b>Request a Feature…</b> (also in &#8984;K and Settings &rarr; Feedback) send your report to Coursion Feedback, our own server at <code>polaris-backend-489776622782.europe-west1.run.app</code>. Nothing is sent until you use the sheet:</p>
+        <ul>
+          <li><b>While you write.</b> When you move on from your line to the preview, Cue sends that line with the app version and your macOS version, so the server can tell you whether someone already reported the same thing. That check stores nothing.</li>
+          <li><b>When you press Send.</b> The report holds your text and your answer to a follow-up question, if one was asked, the app version and your macOS version, and, behind a switch, the build number, your Mac model and your language setting. Two more things go only if you switch them on in the preview: a screenshot of the Cue window you reported from (it starts off, because a terminal shows what you are working on), and the last few Cue actions by name, such as &ldquo;New tab&rdquo; or &ldquo;Split pane&rdquo;. Never the commands you run, their output, paths, URLs or anything you typed in a terminal. The preview shows exactly what will be sent before you press Send.</li>
+          <li><b>Following your reports.</b> Opening Settings &rarr; Feedback, and launching Cue after you have sent a report, asks the server for the status of your own reports so Cue can show replies and say thanks when your fix ships.</li>
+        </ul>
+        <p>Reports are tied to a random ID that Cue keeps in your Keychain; the server stores only a scrambled form of it, not your name, email or account. Screenshots are deleted 30 days after the issue ships; the text stays with the issue so we can follow it up. Your name is never shown publicly unless you choose to be credited. Cue doesn't record audio for feedback.</p>
       </section>
 
       <section>
