@@ -10,7 +10,35 @@
     
     
     
+    
     <item>
+      <title>Version 0.5.2</title>
+      <pubDate>Tue, 22 Dec 2026 20:15:03 +0300</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.5.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Cue 0.5.2 lets you report a problem or ask for a feature without leaving Cue, and tells you when your fix ships.</p>
+<h5>Feedback from inside Cue</h5>
+<ul>
+<li><strong>Report a problem in one line</strong> — Help → Report a Problem… (⌥⌘/) or ⌘K. You see exactly what will be sent before you press Send, and whether anyone else hit the same thing.</li>
+<li><strong>Ask for a feature</strong> — Help → Request a Feature… sends an idea the same way, and adds your vote if someone asked first.</li>
+<li><strong>Nothing from your terminal by default</strong> — The screenshot of Cue&#x27;s window starts off. Recent actions are names like &quot;Split pane&quot;, never commands, paths or output.</li>
+<li><strong>Follow it in Settings</strong> — Settings → Feedback lists your reports with their status and replies, and Cue says thanks once when your fix ships.</li>
+</ul>
+<h5>Ready before your shell</h5>
+<ul>
+<li><strong>Type the moment Cue opens</strong> — The composer is ready from the first frame, with no &quot;Starting zsh&quot; spinner. Type while your shell loads; Return runs it once the shell is ready.</li>
+<li><strong>Know why the shell is slow</strong> — When your startup files take over a second, Cue says how long, and points at nvm if it loads Node on every start. Off in Settings → Input &amp; History.</li>
+<li><strong>Quiet when idle</strong> — A new tab sitting idle no longer keeps the CPU busy; its breathing cursor used to cost about 10%.</li>
+<li><strong>A roomier composer</strong> — Where it runs, folder, branch and last run sit above a roomy input with +, the mode picker and Run.</li>
+</ul>
+<h5>Seasonal touches</h5>
+<ul>
+<li><strong>Snow and string lights in winter</strong> — Snow falls onto the composer and lights glow under it, timed to winter where you are. Reduce Motion holds them still. Off in Settings → Appearance.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/Coursion-Studio/cue/releases/download/v0.5.2/Cue-0.5.2.dmg" type="application/octet-stream" sparkle:edSignature="oosa8cwb8AMyYCG7NS51XzV9p6IAmQ2YxwK1tx7o7Pm6LRqT1j80s4KXKVBNvHc0Kny+7bCgkC+e7CNuZZrzDA==" length="18036623" />
+    </item>
+<item>
       <title>Version 0.5.1</title>
       <pubDate>Mon, 30 Nov 2026 16:46:43 +0300</pubDate>
       <sparkle:version>8</sparkle:version>

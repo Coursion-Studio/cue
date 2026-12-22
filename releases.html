@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Release notes — Cue</title>
-  <meta name="description" content="What changed in each version of Cue, the native macOS terminal. Latest: 0.5.1." />
+  <meta name="description" content="What changed in each version of Cue, the native macOS terminal. Latest: 0.5.2." />
   <link rel="canonical" href="https://cue.coursion.studio/releases.html" />
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -14,14 +14,10 @@
   <meta property="og:site_name" content="Cue" />
   <meta property="og:url" content="https://cue.coursion.studio/releases.html" />
   <meta property="og:title" content="Release notes — Cue" />
-  <meta property="og:description" content="What changed in each version of Cue. Latest: 0.5.1." />
+  <meta property="og:description" content="What changed in each version of Cue. Latest: 0.5.2." />
   <meta property="og:image" content="https://cue.coursion.studio/og.jpg?v=ec727f9900" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0E1224" />
-  <script>
-    !function(t,e){var o,n,p,r;e.__SV||(window.posthog&&window.posthog.__loaded)||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.crossOrigin="anonymous",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once unregister identify reset opt_in_capturing opt_out_capturing set_config debug".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
-    posthog.init('phc_ytozD6V5vy8WTaLtbqf7LMBNydwQpchZm4yyXEMDgi2Z',{api_host:'https://eu.i.posthog.com',persistence:'memory',person_profiles:'never',autocapture:false,capture_pageview:true,capture_pageleave:false,disable_session_recording:true,respect_dnt:true,loaded:function(p){p.register({app:'Website',site:location.hostname})}});
-  </script>
 </head>
 <body class="legal-page">
   <div class="legal-glow" aria-hidden="true"></div>
@@ -39,10 +35,37 @@
       <h1>What's new in Cue</h1>
       <p class="lede">Every version, newest first. Cue checks for updates once a day, or choose <b>Check for Updates…</b> in the Cue menu.</p>
 
+      <article class="release" id="v0.5.2" aria-labelledby="v0.5.2-title">
+        <header class="release-head">
+          <h2 id="v0.5.2-title"><a href="#v0.5.2">0.5.2</a></h2>
+          <span class="release-latest">Latest</span><time datetime="2026-12-22">22 December 2026</time>
+          <a class="release-link" href="https://github.com/Coursion-Studio/cue/releases/tag/v0.5.2">GitHub release</a>
+        </header>
+        <p>Cue 0.5.2 lets you report a problem or ask for a feature without leaving Cue, and tells you when your fix ships.</p>
+        <h3>Feedback from inside Cue</h3>
+        <ul>
+        <li><strong>Report a problem in one line</strong> — Help → Report a Problem… (⌥⌘/) or ⌘K. You see exactly what will be sent before you press Send, and whether anyone else hit the same thing.</li>
+        <li><strong>Ask for a feature</strong> — Help → Request a Feature… sends an idea the same way, and adds your vote if someone asked first.</li>
+        <li><strong>Nothing from your terminal by default</strong> — The screenshot of Cue&#x27;s window starts off. Recent actions are names like &quot;Split pane&quot;, never commands, paths or output.</li>
+        <li><strong>Follow it in Settings</strong> — Settings → Feedback lists your reports with their status and replies, and Cue says thanks once when your fix ships.</li>
+        </ul>
+        <h3>Ready before your shell</h3>
+        <ul>
+        <li><strong>Type the moment Cue opens</strong> — The composer is ready from the first frame, with no &quot;Starting zsh&quot; spinner. Type while your shell loads; Return runs it once the shell is ready.</li>
+        <li><strong>Know why the shell is slow</strong> — When your startup files take over a second, Cue says how long, and points at nvm if it loads Node on every start. Off in Settings → Input &amp; History.</li>
+        <li><strong>Quiet when idle</strong> — A new tab sitting idle no longer keeps the CPU busy; its breathing cursor used to cost about 10%.</li>
+        <li><strong>A roomier composer</strong> — Where it runs, folder, branch and last run sit above a roomy input with +, the mode picker and Run.</li>
+        </ul>
+        <h3>Seasonal touches</h3>
+        <ul>
+        <li><strong>Snow and string lights in winter</strong> — Snow falls onto the composer and lights glow under it, timed to winter where you are. Reduce Motion holds them still. Off in Settings → Appearance.</li>
+        </ul>
+      </article>
+
       <article class="release" id="v0.5.1" aria-labelledby="v0.5.1-title">
         <header class="release-head">
           <h2 id="v0.5.1-title"><a href="#v0.5.1">0.5.1</a></h2>
-          <span class="release-latest">Latest</span><time datetime="2026-11-16">16 November 2026</time>
+          <time datetime="2026-11-16">16 November 2026</time>
           <a class="release-link" href="https://github.com/Coursion-Studio/cue/releases/tag/v0.5.1">GitHub release</a>
         </header>
         <p>Cue 0.5.1 gets a floating capsule and calm, transcript-style output, opens folders from anywhere, and lands new tabs on a ready prompt.</p>
