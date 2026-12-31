@@ -49,7 +49,7 @@ Get the latest DMG from [Releases](https://github.com/Coursion-Studio/cue/releas
 | ⇧⌘P | Snippets |
 | ⌃R | Search history |
 | ⌃` | Quick Terminal (global, configurable) |
-| ⌘B | Show or hide the tab sidebar |
+| ⌘S | Fold or unfold the tab sidebar |
 | ⌘F | Find in output |
 
 ## Updates
