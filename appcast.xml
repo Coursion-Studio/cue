@@ -11,7 +11,27 @@
     
     
     
+    
     <item>
+      <title>Version 0.5.3</title>
+      <pubDate>Thu, 31 Dec 2026 17:14:57 +0300</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Cue 0.5.3 puts folding the tab sidebar on ⌘S and brings summer to the composer.</p>
+<h5>Sidebar</h5>
+<ul>
+<li><strong>⌘S folds the sidebar</strong> — Press it to shrink your tabs to icons, and again to bring them back. ⌘B still works.</li>
+<li><strong>A smoother fold</strong> — The sidebar slides in one motion, and its button and the window title ride along. Press ⌘S again mid-way and it turns round.</li>
+<li><strong>Text stays intact when you resize</strong> — Resizing a window with a long history no longer joins unrelated lines together.</li>
+</ul>
+<h5>Seasonal touches</h5>
+<ul>
+<li><strong>A beach in summer</strong> — From June to August, or December to February down south, a shoreline, parasol and gulls sit above the composer. Run breaks a wave.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/Coursion-Studio/cue/releases/download/v0.5.3/Cue-0.5.3.dmg" type="application/octet-stream" sparkle:edSignature="2HLR/DcqGCqkgia8MWdNcWUsOMRfHlp3OeAmav7HgEUFOCXFLn8cCtt2xUFYdbfMbXTD9/pJLLWbMYZ3j7RGCQ==" length="18315917" />
+    </item>
+<item>
       <title>Version 0.5.2</title>
       <pubDate>Tue, 22 Dec 2026 20:15:03 +0300</pubDate>
       <sparkle:version>9</sparkle:version>
